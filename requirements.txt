@@ -1,0 +1,5 @@
+# Bibliothek zur Datenanalyse und Verarbeitung von Tabellen
+import pandas as pd
+
+# Bibliothek zur Erstellung von Diagrammen und Grafiken
+import matplotlib.pyplot as plt

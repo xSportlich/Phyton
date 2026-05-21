@@ -1,0 +1,29 @@
+{
+    "name": "Eduard Kammerzel",
+    "ziel_notenschnitt": 1.5,
+    "ziel_lernzeit_pro_woche": 20,
+    "ziel_studiendauer": 6,
+    "belegungen": [
+        {
+            "modul": "Python",
+            "credits": 10,
+            "pruefungstyp": "Portfolio",
+            "note": 1.7,
+            "lernzeit": 25
+        },
+        {
+            "modul": "Datenbanken",
+            "credits": 5,
+            "pruefungstyp": "Klausur",
+            "note": 2.0,
+            "lernzeit": 15
+        },
+        {
+            "modul": "Mathematik",
+            "credits": 5,
+            "pruefungstyp": "Klausur",
+            "note": 2.3,
+            "lernzeit": 18
+        }
+    ]
+}
